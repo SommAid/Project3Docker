@@ -1,0 +1,6 @@
+services:
+  project3docker:
+    image: project3docker
+    build:
+      context: .
+      dockerfile: ./Dockerfile
